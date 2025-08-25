@@ -70,7 +70,30 @@ const LinhaDoTempo: React.FC = () => {
               </p>
             </div>
             
-            <Timeline events={timelineEvents} />
+            <div className="bg-gray-800 rounded-lg p-8 text-center">
+              <h3 className="text-2xl font-bold text-white mb-4">Linha do Tempo Interativa</h3>
+              <p className="text-gray-300 mb-6">
+                Em breve disponibilizaremos uma linha do tempo interativa completa com todos os marcos históricos de Uberlândia.
+              </p>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-8">
+                <div className="text-center">
+                  <div className="text-3xl font-bold text-blue-400 mb-2">1632</div>
+                  <div className="text-gray-300">Chegada dos Bandeirantes</div>
+                </div>
+                <div className="text-center">
+                  <div className="text-3xl font-bold text-blue-400 mb-2">1888</div>
+                  <div className="text-gray-300">Fundação de Uberlândia</div>
+                </div>
+                <div className="text-center">
+                  <div className="text-3xl font-bold text-blue-400 mb-2">1917</div>
+                  <div className="text-gray-300">Palácio dos Leões</div>
+                </div>
+                <div className="text-center">
+                  <div className="text-3xl font-bold text-blue-400 mb-2">2012</div>
+                  <div className="text-gray-300">Teatro Municipal</div>
+                </div>
+              </div>
+            </div>
           </div>
         </section>
 
